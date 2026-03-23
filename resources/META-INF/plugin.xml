@@ -1,0 +1,29 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <idea-version since-build="231" until-build="261.*" />
+    <change-notes><![CDATA[<h2>3.5.3 - 2026-02-05</h2>
+
+<h3>Added</h3>
+
+<ul><li>Support 2026.1</li></ul>]]></change-notes>
+    <version>3.5.3</version>
+    <id>com.github.catppuccin.jetbrains.islands</id>
+    <name>Islands Catppuccin Theme</name>
+    <vendor url="https://github.com/catppuccin">Catppuccin</vendor>
+    <description>此插件仅对 Catppuccin 主题添加 Islands UI 支持,源项目https://github.com/catppuccin</description>
+    <depends>com.intellij.modules.platform</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.github.catppuccin.latte.jetbrains" path="/themes/latte.theme.json" />
+        <themeProvider id="com.github.catppuccin.frappe.jetbrains" path="/themes/frappe.theme.json" />
+        <themeProvider id="com.github.catppuccin.macchiato.jetbrains" path="/themes/macchiato.theme.json" />
+        <themeProvider id="com.github.catppuccin.mocha.jetbrains" path="/themes/mocha.theme.json" />
+        <bundledColorScheme id="com.github.catppuccin.latte.italics.jetbrains" path="/themes/latte" />
+        <bundledColorScheme id="com.github.catppuccin.frappe.italics.jetbrains" path="/themes/frappe" />
+        <bundledColorScheme id="com.github.catppuccin.macchiato.italics.jetbrains" path="/themes/macchiato" />
+        <bundledColorScheme id="com.github.catppuccin.mocha.italics.jetbrains" path="/themes/mocha" />
+        <bundledColorScheme id="com.github.catppuccin.latte.no.italics.jetbrains" path="/themes/latte-no-italics" />
+        <bundledColorScheme id="com.github.catppuccin.frappe.no.italics.jetbrains" path="/themes/frappe-no-italics" />
+        <bundledColorScheme id="com.github.catppuccin.macchiato.no.italics.jetbrains" path="/themes/macchiato-no-italics" />
+        <bundledColorScheme id="com.github.catppuccin.mocha.no.italics.jetbrains" path="/themes/mocha-no-italics" />
+    </extensions>
+</idea-plugin>
